@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catch AI on Amazon · Kindle eBook</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0b0930">
+  <link rel="canonical" href="https://hoyarzun.github.io/catch-ai/">
+  <link rel="icon" href="../favicon.ico" sizes="48x48">
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+
+  <!-- Vista previa al compartir este enlace corto en redes -->
+  <meta property="og:type" content="book">
+  <meta property="og:site_name" content="Catch AI">
+  <meta property="og:url" content="https://hoyarzun.github.io/catch-ai/amazon/">
+  <meta property="og:title" content="Catch AI: Vision on AI · Kindle eBook on Amazon">
+  <meta property="og:description" content="This isn't just search. This thinks with me. Second edition, 2026.">
+  <meta property="og:image" content="https://hoyarzun.github.io/catch-ai/assets/img/og-catch-ai.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <!-- El destino se cambia en assets/js/config.js (amazon.ebook) -->
+  <script src="../assets/js/config.js"></script>
+  <script>
+    (function () {
+      var a = (window.CATCH_AI || {}).amazon || {};
+      var url = a.ebook || a.search;
+      if (url) {
+        window.location.replace(url);
+        document.addEventListener("DOMContentLoaded", function () {
+          document.getElementById("go").href = url;
+        });
+      }
+    })();
+  </script>
+</head>
+<body class="plain">
+  <main class="plain__box">
+    <img src="../assets/img/emblem.svg" alt="" width="64" height="64">
+    <h1>Taking you to Amazon…</h1>
+    <p>Catch AI: Vision on AI · Kindle eBook<br><span lang="es">Te estamos llevando a Amazon…</span></p>
+    <a id="go" class="btn btn--primary" href="https://www.amazon.com/s?k=Catch+AI+Vision+on+AI+Humberto+Oyarzun">Continue to Amazon · Ir a Amazon</a>
+    <p><a href="../">Back to the book’s website · Volver al sitio del libro</a></p>
+  </main>
+</body>
+</html>
