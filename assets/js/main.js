@@ -44,9 +44,12 @@
     "ebook.paperbackMeta": "6 × 9 pulgadas · 192 páginas · ISBN 9798150495388",
     "ebook.stores": "También disponible en:",
 
-    "chat.q": "Si pudieras estimar/exagerar una edad, ¿cuánto sería lo que una persona debe tener para saber más que tú en alguna temática o especialidad?",
-    "chat.typing": "La IA está escribiendo",
-    "chat.caption": "Una conversación con una IA, del primer sitio del libro.",
+    "gallery.kicker": "Galería",
+    "gallery.title": "Mentes afines, a través de la IA",
+    "gallery.lead": "Referencias de personas que piensan lo mismo, bajo el concepto de IA. Vienen de la primera versión de este sitio.",
+    "gallery.alt1": "Encabezado del perfil de aimademedoit",
+    "gallery.alt2": "Búsqueda de aimademedoit con un resultado llamado AI",
+    "gallery.alt3": "Mensaje: «Si pudieras estimar/exagerar una edad, ¿cuánto sería lo que una persona debe tener para saber más que tú en alguna temática o especialidad?»",
 
     "idea.kicker": "La idea del libro",
     "idea.title": "La IA es el fuego de esta generación",
@@ -73,7 +76,7 @@
     "inside.title": "Tres actos, doce capítulos",
     "inside.lead": "Cada capítulo termina con acciones y una pregunta que responde el siguiente.",
     "inside.intro": "Introducción",
-    "inside.introText": "Dónde empezó todo: el 5 de enero de 2023.",
+    "inside.introText": "Dónde empezó todo: enero de 2023.",
     "act1.label": "Acto I · Capítulos 1–4",
     "act1.desc": "Mentalidad y bases.",
     "act2.label": "Acto II · Capítulos 5–8",
@@ -96,7 +99,7 @@
     "inside.epilogueText": "Dos preguntas: ¿cómo cambió la IA tu forma de trabajar y de pensar? ¿Cómo equilibras la automatización con la creatividad humana?",
 
     "author.kicker": "Sobre el autor",
-    "author.p1": "Emprendedor chileno de Temuco. Conoció la IA una noche de verano en Coyhaique, el 5 de enero de 2023, mientras estudiaba Ingeniería Comercial en la Universidad Autónoma de Chile, y no se detuvo.",
+    "author.p1": "Emprendedor chileno de Temuco. Conoció la IA una noche de verano en Coyhaique, en enero de 2023, mientras estudiaba Ingeniería Comercial en la Universidad Autónoma de Chile, y no se detuvo.",
     "author.p2": "Hoy dirige <strong>Araucan IA</strong>, que crea contenido con IA para pymes, y <strong>AI Otrebmuh</strong>, su canal creativo de IA. <em>Catch AI</em> es su primer libro.",
     "author.play": "Reproducir el short de AI Otrebmuh en YouTube",
     "author.video": "Un short de AI Otrebmuh. El video se carga desde YouTube al presionar reproducir.",
@@ -123,8 +126,10 @@
     "support.kicker": "Apoya este proyecto",
     "support.title": "Que el fuego siga encendido",
     "support.lead": "¿Te gustó el contenido? Puedes hacer una donación voluntaria para apoyar nuevas publicaciones como esta.",
-    "support.paypal": "Paga con tu cuenta PayPal, por el monto que elijas.",
+    "support.paypal": "Elige USD 3, 5 o 10 y paga con tarjeta o con PayPal.",
     "support.paypalCta": "Donar con PayPal",
+    "support.paypalMe": "¿Otro monto?",
+    "support.received": "¡Gracias por tu apoyo! Tu aporte ayuda a que existan nuevas publicaciones.",
     "support.wise": "Si usas Wise, envíalo a mi Wisetag en segundos.",
     "support.wiseCta": "Enviar con Wise",
     "support.world": "Desde World App, envía WLD a mi usuario. Desde otra billetera, usa la dirección en World Chain.",
@@ -160,7 +165,7 @@
     "links.work": "Trabajemos",
     "links.coaching": "Coaching de IA por WhatsApp",
     "links.support": "Apoya el proyecto",
-    "links.paypalHandle": "Donación voluntaria",
+    "links.paypalHandle": "USD 3, 5 o 10 · tarjeta o PayPal",
     "links.wiseHandle": "Desde tu cuenta Wise",
     "links.world": "Worldcoin (WLD)",
     "links.worldHandle": "Usuario y dirección"
@@ -482,6 +487,18 @@
     document.head.appendChild(script);
   }
 
+  /* ---------- Gracias, al volver desde PayPal (?thanks=1) ---------- */
+  function initThanks() {
+    var params = new URLSearchParams(window.location.search);
+    if (params.get("thanks") !== "1") return;
+    document.querySelectorAll("[data-thanks]").forEach(function (el) { el.hidden = false; });
+    params.delete("thanks");
+    var query = params.toString();
+    try {
+      history.replaceState(null, "", window.location.pathname + (query ? "?" + query : "") + window.location.hash);
+    } catch (e) { /* sin historial: se queda la URL */ }
+  }
+
   /* ---------- Inicio ---------- */
   function init() {
     applyLinks();
@@ -495,6 +512,7 @@
     initMenu();
     initVideo();
     initCopy();
+    initThanks();
     injectStructuredData();
     document.querySelectorAll("[data-year]").forEach(function (el) { el.textContent = String(new Date().getFullYear()); });
   }

@@ -25,7 +25,10 @@ window.CATCH_AI = {
 
   // Donaciones
   support: {
-    paypal: "https://www.paypal.com/paypalme/HUMBERTO0864", // verificado el 10-dic-2026
+    // Enlace de pago para donaciones: USD 3, 5 o 10, con tarjeta o PayPal (creado el 15-dic-2026)
+    paypal: "https://www.paypal.com/ncp/payment/PLB-PHRKQDSSCYKT",
+    // PayPal.Me, para quien quiera donar otro monto (verificado el 15-dic-2026)
+    paypalMe: "https://www.paypal.com/paypalme/HUMBERTO0864",
     wise: "",           // Link de tu Wisetag, por ejemplo "https://wise.com/pay/me/tuwisetag"
     worldUsername: "",  // Tu usuario de World App, sin @
     worldAddress: ""    // Tu dirección de billetera en World Chain (empieza con 0x)

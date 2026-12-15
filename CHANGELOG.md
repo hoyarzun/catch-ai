@@ -2,6 +2,27 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Las versiones siguen [Versionado Semántico](https://semver.org/lang/es/).
 
+## [1.2.0] - 2026-12-15
+
+Un solo fondo, galería de referencias y enlace de pago para donaciones.
+
+### Agregado
+
+- Enlace de pago de PayPal para donaciones, con montos de USD 3, 5 o 10 y pago con tarjeta o con PayPal (`support.paypal`). PayPal.Me queda como opción para otro monto (`support.paypalMe`).
+- Agradecimiento en la sección de donaciones al volver de PayPal (`?thanks=1`).
+- Galería con las tres capturas de *aimademedoit* del sitio v1, como referencias de personas que piensan lo mismo bajo el concepto de IA (`assets/img/gallery`). Cada una se abre en tamaño completo.
+
+### Cambiado
+
+- Todo el sitio va sobre un solo fondo difuminado; las secciones ya no tienen fondo propio.
+- La introducción del libro y el texto del autor dicen «enero de 2023».
+- «La idea del libro» queda en una columna, sin la conversación rehecha en HTML.
+- Los cuatro puntos principales comparten un mismo estilo de tarjeta.
+
+### Quitado
+
+- Fondos y texturas por sección: montañas con niebla, pizarra, cielo con cumbres, red neuronal, nubes, pergamino, arena, ondas metálicas y madera carbonizada.
+
 ## [1.1.0] - 2026-12-15
 
 Rediseño visual con el aspecto del Google Site v1.

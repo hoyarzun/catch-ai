@@ -6,22 +6,29 @@ Guía para conseguir el enlace de cada canal y ponerlo en el sitio. Todos van en
 
 | Canal | Estado | Valor en `config.js` |
 | --- | --- | --- |
-| PayPal | ✅ Activo; verificado con el conector de PayPal el 15-dic-2026 | `support.paypal` = `https://www.paypal.com/paypalme/HUMBERTO0864` |
+| PayPal: enlace de pago para donar | ✅ Activo; creado el 15-dic-2026 (USD 3, 5 o 10, con tarjeta o PayPal) | `support.paypal` = `https://www.paypal.com/ncp/payment/PLB-PHRKQDSSCYKT` |
+| PayPal.Me (otro monto) | ✅ Activo; revisado el 15-dic-2026 | `support.paypalMe` = `https://www.paypal.com/paypalme/HUMBERTO0864` |
 | Wise | ⏳ Falta tu Wisetag | `support.wise` = `""` |
 | Worldcoin (WLD) | ⏳ Falta tu usuario o dirección de World App | `support.worldUsername` = `""`, `support.worldAddress` = `""` |
 
 ## PayPal
 
-- El enlace del sitio anterior, `paypal.me/HUMBERTO0864`, abre el perfil **Humberto Oyarzun Valdebenito (@HUMBERTO0864)**, con el botón **Enviar** activo (revisado el 10-dic-2026). El sitio nuevo usa ese mismo enlace.
+El sitio usa dos enlaces de PayPal:
+
+- **Enlace de pago para donar** (`support.paypal`, botón principal): *Apoya Catch AI · Support Catch AI*, con un menú «Monto · Amount» de USD 3, 5 o 10. Se puede pagar con cuenta PayPal o **con tarjeta, sin cuenta**. Al terminar, PayPal devuelve a la persona a `https://hoyarzun.github.io/catch-ai/?thanks=1#support`, donde el sitio le da las gracias.
+- **PayPal.Me** (`support.paypalMe`, enlace «¿Otro monto?»): `paypal.me/HUMBERTO0864`, el perfil **Humberto Oyarzun Valdebenito (@HUMBERTO0864)**, para quien quiera donar otro monto con su cuenta PayPal.
+
+Ten en cuenta:
+
+- El enlace de pago se administra en tu cuenta PayPal, en la sección de enlaces de pago (*Pay links & buttons*), donde están también los de GGGFit: ahí puedes cambiar los montos, pausarlo o ver sus pagos. Si lo reemplazas por otro, pon el nuevo enlace en `support.paypal`.
+- Para PayPal, cada aporte por este enlace es la compra de un «producto» (así funcionan los enlaces de pago), y descuenta su comisión de cada pago recibido.
 - Las donaciones llegan aunque no entres a la cuenta, pero para retirarlas al banco tienes que recuperar el acceso a PayPal (el mensaje de verificación no te estaba llegando).
-- Si algún día cambias tu enlace de PayPal.Me, reemplázalo en `support.paypal`.
 
 ### Verificación con el conector de PayPal (15-dic-2026)
 
 - El conector de PayPal responde y está conectado a tu cuenta personal: es la que tiene los enlaces de pago de GGGFit (coaching mensual, USD 180) y Avava Mask, ambos activos.
 - No hay transacciones en los últimos 31 días (16-nov al 15-dic-2026), así que todavía no hay donaciones que revisar.
-- No hay un enlace de pago para donaciones: el sitio usa PayPal.Me, que sigue activo con el perfil «Humberto Oyarzun Valdebenito (@HUMBERTO0864)».
-- Opción para más adelante: un enlace de pago de PayPal como el de GGGFit muestra «pagar con tarjeta», así que permitiría apoyar sin cuenta PayPal. Esos enlaces llevan montos fijos (por ejemplo, USD 3, 5 y 10 como opciones). Si lo creas, ponlo en `support.paypal`.
+- Ese mismo día se creó el enlace de pago **Apoya Catch AI · Support Catch AI** (`PLB-PHRKQDSSCYKT`, activo y reutilizable) con USD 3, 5 y 10. Su página muestra el menú de montos, el botón de PayPal y «o pagar con tarjeta».
 
 ## Wise (Wisetag)
 
