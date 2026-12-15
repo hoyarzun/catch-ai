@@ -62,7 +62,7 @@
   </header>
 
   <main id="main">
-    <!-- PORTADA -->
+    <!-- PORTADA: cielo estrellado del sitio v1 -->
     <section class="hero" aria-labelledby="hero-title">
       <div class="stars" aria-hidden="true"></div>
       <div class="wrap hero__grid">
@@ -85,60 +85,151 @@
         </div>
         <figure class="hero__cover">
           <div class="rings" aria-hidden="true"></div>
+          <img class="spark spark--a" src="assets/emoji/sparkles.webp" alt="" width="84" height="84">
+          <img class="spark spark--b" src="assets/emoji/sparkles.webp" alt="" width="52" height="52">
           <img class="cover" src="assets/img/cover.webp" srcset="assets/img/cover-400.webp 400w, assets/img/cover.webp 608w" sizes="(max-width: 860px) 62vw, 340px" width="608" height="912" alt="Cover of Catch AI: Vision on AI by Humberto Oyarzún Valdebenito" data-i18n-alt="hero.coverAlt" fetchpriority="high">
         </figure>
       </div>
-      <a class="scroll-cue" href="#idea" data-i18n="hero.more">What’s inside ↓</a>
+      <a class="scroll-cue" href="#ebook" data-i18n="hero.more">Discover the book ↓</a>
     </section>
 
-    <!-- LA IDEA DEL LIBRO -->
-    <section id="idea" class="section" aria-labelledby="idea-title">
-      <div class="wrap narrow">
-        <p class="kicker" data-i18n="idea.kicker">The idea behind the book</p>
-        <h2 id="idea-title" class="section__title" data-i18n="idea.title">AI is this generation’s fire</h2>
-        <blockquote class="quote">
-          <p data-i18n="idea.quote">“Catch AI isn’t just another technical manual on artificial intelligence. It’s the real testimony of a Chilean entrepreneur who discovered, experimented with and tamed one of the most transformative technologies of our time. This book is born from an urgent need: to democratize knowledge about AI so it isn’t a privilege of the few, but a tool for many. The central thesis: artificial intelligence is to this generation what fire was to our ancestors—an element that can warm or burn, light up or dim, depending on how we understand and use it. It’s not about fearing it or blindly worshipping it, but learning to live with it, make the most of it and, above all, keep our humanity in the process.”</p>
-          <footer class="quote__caption" data-i18n="idea.caption">From the note that opens the book (in Spanish in the original).</footer>
-        </blockquote>
-        <div class="audience">
-          <svg aria-hidden="true"><use href="assets/img/icons.svg#i-spark"/></svg>
-          <p data-i18n="idea.audience"><strong>Who it’s for:</strong> the skeptic, the anti-AI reader, anyone looking for new points of view, or anyone who wants an archive of how this “new” technology has evolved since 2023.</p>
+    <!-- NUBE DE PALABRAS: la primera imagen del encabezado del sitio v1 -->
+    <div class="cloud-band" aria-hidden="true">
+      <div class="wrap">
+        <div class="tablet">
+          <img class="tablet__spark" src="assets/emoji/sparkles.webp" alt="" width="96" height="96" loading="lazy">
+          <p class="words">
+            <span class="w s3 c4">discern</span>
+            <span class="w s2 c2 v">notice</span>
+            <span class="w s4 c1">detect</span>
+            <span class="w s2 c5">observe</span>
+            <span class="w s3 c3">find</span>
+            <span class="w s1 c6 v">prompt</span>
+            <span class="w s6 c1">catch</span>
+            <span class="w s2 c4">reveal</span>
+            <span class="w s1 c5 v">spot</span>
+            <span class="w s3 c2">discover</span>
+            <span class="w s2 c6">sense</span>
+            <span class="w s4 c3">perceive</span>
+            <span class="w s1 c4">track</span>
+            <span class="w s2 c1 v">grasp</span>
+            <span class="w s3 c5">vision</span>
+            <span class="w s1 c2">context</span>
+            <span class="w s2 c3">create</span>
+            <span class="w s1 c6">fire</span>
+            <span class="w s2 c4 v">learn</span>
+            <span class="w s1 c1">change</span>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- EBOOK: tarjeta del sitio v1 sobre montañas con niebla -->
+    <section id="ebook" class="section section--mist" aria-labelledby="ebook-title">
+      <div class="wrap">
+        <article class="ebook">
+          <div class="ebook__text">
+            <h2 id="ebook-title" class="ebook__title"><img src="assets/emoji/notebook.webp" alt="" width="60" height="60" loading="lazy"> Ebook</h2>
+            <p class="ebook__lead" data-i18n="ebook.lead">Explore a visionary guide powered by artificial intelligence. Connect ideas, discover tools and transform the way you think.</p>
+            <p class="ebook__note" data-i18n="ebook.note"><strong>Second edition · 2026.</strong> This edition turns the first edition’s visual notes into figures and diagrams, and lightly revises the text.</p>
+            <div class="ebook__ctas">
+              <a class="btn btn--light" href="amazon/" data-link="amazon.ebook">
+                <svg aria-hidden="true"><use href="assets/img/icons.svg#i-book"/></svg>
+                <span data-i18n="cta.ebookAmazon">Kindle eBook on Amazon</span>
+              </a>
+              <a class="btn btn--ghost" href="paperback/" data-link="amazon.paperback">
+                <svg aria-hidden="true"><use href="assets/img/icons.svg#i-bag"/></svg>
+                <span data-i18n="cta.paperbackAmazon">Paperback on Amazon</span>
+              </a>
+            </div>
+            <dl class="ebook__meta">
+              <div><dt data-i18n="ebook.ebookLabel">Kindle eBook</dt><dd>ASIN B0HVBPBGL4</dd></div>
+              <div><dt data-i18n="ebook.paperbackLabel">Paperback</dt><dd data-i18n="ebook.paperbackMeta">6 × 9 in · 192 pages · ISBN 9798150495388</dd></div>
+            </dl>
+            <div class="stores" data-stores hidden>
+              <p data-i18n="ebook.stores">Also available at:</p>
+              <ul class="stores__list"></ul>
+            </div>
+          </div>
+          <img class="ebook__cover" src="assets/img/cover-400.webp" width="400" height="600" alt="Cover of Catch AI: Vision on AI by Humberto Oyarzún Valdebenito" data-i18n-alt="hero.coverAlt" loading="lazy">
+        </article>
+      </div>
+    </section>
+
+    <!-- LA IDEA: pizarra verde con la conversación del sitio v1 -->
+    <section id="idea" class="section section--chalk" aria-labelledby="idea-title">
+      <div class="wrap idea">
+        <figure class="chat">
+          <div class="chat__search" aria-hidden="true">aimademedoit</div>
+          <div class="chat__head">
+            <span class="chat__avatar" aria-hidden="true">A</span>
+            <span class="chat__who"><strong>aimademedoit</strong><small>AI</small></span>
+          </div>
+          <div class="chat__body">
+            <p class="bubble bubble--me" data-i18n="chat.q">If you could estimate, or exaggerate, an age: how old would someone need to be to know more than you about a topic or specialty?</p>
+            <p class="bubble bubble--ai" role="img" aria-label="The AI is typing" data-i18n-aria="chat.typing"><span class="dot"></span><span class="dot"></span><span class="dot"></span></p>
+          </div>
+          <figcaption data-i18n="chat.caption">A conversation with an AI, from the first version of this site.</figcaption>
+        </figure>
+        <div class="idea__text">
+          <p class="kicker" data-i18n="idea.kicker">The idea behind the book</p>
+          <h2 id="idea-title" class="section__title"><img class="title-emoji" src="assets/emoji/fire.webp" alt="" width="54" height="54" loading="lazy"> <span data-i18n="idea.title">AI is this generation’s fire</span></h2>
+          <blockquote class="quote">
+            <p data-i18n="idea.quote">“Catch AI isn’t just another technical manual on artificial intelligence. It’s the real testimony of a Chilean entrepreneur who discovered, experimented with and tamed one of the most transformative technologies of our time. This book is born from an urgent need: to democratize knowledge about AI so it isn’t a privilege of the few, but a tool for many. The central thesis: artificial intelligence is to this generation what fire was to our ancestors—an element that can warm or burn, light up or dim, depending on how we understand and use it. It’s not about fearing it or blindly worshipping it, but learning to live with it, make the most of it and, above all, keep our humanity in the process.”</p>
+            <footer class="quote__caption" data-i18n="idea.caption">From the note that opens the book (in Spanish in the original).</footer>
+          </blockquote>
+          <div class="audience">
+            <svg aria-hidden="true"><use href="assets/img/icons.svg#i-spark"/></svg>
+            <p data-i18n="idea.audience"><strong>Who it’s for:</strong> the skeptic, the anti-AI reader, anyone looking for new points of view, or anyone who wants an archive of how this “new” technology has evolved since 2023.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- PUNTOS PRINCIPALES (del sitio anterior, verificados con el libro) -->
-    <section id="topics" class="section section--deep" aria-labelledby="topics-title">
-      <div class="wrap">
-        <div class="section__head">
-          <p class="kicker" data-i18n="topics.kicker">What you’ll find</p>
-          <h2 id="topics-title" class="section__title" data-i18n="topics.title">Four ways into AI</h2>
+    <!-- PUNTOS PRINCIPALES: banda de cielo y banda de red, como el sitio v1 -->
+    <section id="topics" aria-labelledby="topics-title">
+      <div class="band band--sky">
+        <div class="wrap">
+          <div class="section__head section__head--ink">
+            <p class="kicker" data-i18n="topics.kicker">What you’ll find</p>
+            <h2 id="topics-title" class="section__title" data-i18n="topics.title">Four ways into AI</h2>
+          </div>
+          <div class="pillars">
+            <article class="pillar pillar--light">
+              <img class="pillar__emoji" src="assets/emoji/books.webp" alt="" width="112" height="112" loading="lazy">
+              <div>
+                <h3 data-i18n="topics.p1.title">Entry level AI</h3>
+                <p data-i18n="topics.p1.text">User experience explained in simple terms for new users: the essentials, without the technicalities.</p>
+                <p class="pillar__ref" data-i18n="topics.p1.ref">Chapter 3 · AI for Real Humans</p>
+              </div>
+            </article>
+            <article class="pillar pillar--light">
+              <img class="pillar__emoji" src="assets/emoji/hundred-points.webp" alt="" width="112" height="112" loading="lazy">
+              <div>
+                <h3 data-i18n="topics.p2.title">AI for small business owners</h3>
+                <p data-i18n="topics.p2.text">Simple systems first: real cases from small businesses in southern Chile, small and reliable automations before big promises, and when to use cloud or local models.</p>
+                <p class="pillar__ref" data-i18n="topics.p2.ref">Chapters 4, 5, 8 and 12</p>
+              </div>
+            </article>
+          </div>
         </div>
-        <div class="pillars">
-          <article class="pillar">
-            <span class="pillar__emoji" aria-hidden="true">📚</span>
-            <h3 data-i18n="topics.p1.title">Entry level AI</h3>
-            <p data-i18n="topics.p1.text">User experience explained in simple terms for new users: the essentials, without the technicalities.</p>
-            <p class="pillar__ref" data-i18n="topics.p1.ref">Chapter 3 · AI for Real Humans</p>
-          </article>
-          <article class="pillar">
-            <span class="pillar__emoji" aria-hidden="true">💯</span>
-            <h3 data-i18n="topics.p2.title">AI for small business owners</h3>
-            <p data-i18n="topics.p2.text">Simple systems first: real cases from small businesses in southern Chile, small and reliable automations before big promises, and when to use cloud or local models.</p>
-            <p class="pillar__ref" data-i18n="topics.p2.ref">Chapters 4, 5, 8 and 12</p>
-          </article>
-          <article class="pillar">
-            <span class="pillar__emoji" aria-hidden="true">🤖</span>
-            <h3 data-i18n="topics.p3.title">Digital intelligence</h3>
-            <p data-i18n="topics.p3.text">Your personal AI stack and its automation layer: voice and keyboard, a “Context River” for your notes, light agents, Make or Zapier flows and “vibe coding”.</p>
-            <p class="pillar__ref" data-i18n="topics.p3.ref">Chapters 4, 5 and 8</p>
-          </article>
-          <article class="pillar">
-            <span class="pillar__emoji" aria-hidden="true">✅</span>
-            <h3 data-i18n="topics.p4.title">More AI: tomorrow’s asset</h3>
-            <p data-i18n="topics.p4.text">A look ahead, responsibly: emerging trends, your competitive advantage and what we don’t know yet, from hallucinations and misinformation to hardware limits and shifting rules.</p>
-            <p class="pillar__ref" data-i18n="topics.p4.ref">Chapters 9 to 12</p>
-          </article>
+      </div>
+      <div class="band band--network">
+        <div class="wrap">
+          <div class="pillars">
+            <article class="pillar pillar--dark">
+              <h3 data-i18n="topics.p3.title">Digital intelligence</h3>
+              <img class="pillar__emoji" src="assets/emoji/robot.webp" alt="" width="128" height="128" loading="lazy">
+              <p data-i18n="topics.p3.text">Your personal AI stack and its automation layer: voice and keyboard, a “Context River” for your notes, light agents, Make or Zapier flows and “vibe coding”.</p>
+              <p class="pillar__ref" data-i18n="topics.p3.ref">Chapters 4, 5 and 8</p>
+            </article>
+            <article class="pillar pillar--dark">
+              <h3 data-i18n="topics.p4.title">More AI: tomorrow’s asset</h3>
+              <img class="pillar__emoji" src="assets/emoji/check-mark-button.webp" alt="" width="128" height="128" loading="lazy">
+              <p data-i18n="topics.p4.text">A look ahead, responsibly: emerging trends, your competitive advantage and what we don’t know yet, from hallucinations and misinformation to hardware limits and shifting rules.</p>
+              <p class="pillar__ref" data-i18n="topics.p4.ref">Chapters 9 to 12</p>
+            </article>
+          </div>
         </div>
       </div>
     </section>
@@ -200,63 +291,25 @@
       </div>
     </section>
 
-    <!-- EDICIÓN Y FORMATOS -->
-    <section id="edition" class="section section--deep" aria-labelledby="edition-title">
-      <div class="wrap">
-        <div class="section__head">
-          <p class="kicker" data-i18n="edition.kicker">Second edition · 2026</p>
-          <h2 id="edition-title" class="section__title" data-i18n="edition.title">Choose your format</h2>
-          <p class="section__lead" data-i18n="edition.lead">This edition turns the first edition’s visual notes into figures and diagrams, and lightly revises the text.</p>
-        </div>
-        <div class="formats">
-          <article class="format">
-            <svg class="format__icon" aria-hidden="true"><use href="assets/img/icons.svg#i-book"/></svg>
-            <h3 data-i18n="edition.ebook">Kindle eBook</h3>
-            <p data-i18n="edition.ebookText">Read it on any Kindle device or in the free Kindle app.</p>
-            <dl class="format__meta">
-              <div><dt>ASIN</dt><dd>B0HVBPBGL4</dd></div>
-            </dl>
-            <a class="btn btn--primary" href="amazon/" data-link="amazon.ebook" data-i18n="edition.ebookCta">Get the eBook on Amazon</a>
-          </article>
-          <article class="format">
-            <svg class="format__icon" aria-hidden="true"><use href="assets/img/icons.svg#i-bag"/></svg>
-            <h3 data-i18n="edition.paperback">Paperback</h3>
-            <p data-i18n="edition.paperbackText">Printed on demand: 6 × 9 in, 192 pages.</p>
-            <dl class="format__meta">
-              <div><dt>ISBN</dt><dd>9798150495388</dd></div>
-            </dl>
-            <a class="btn btn--ghost" href="paperback/" data-link="amazon.paperback" data-i18n="edition.paperbackCta">Get the paperback on Amazon</a>
-          </article>
-        </div>
-        <div class="stores" data-stores hidden>
-          <p data-i18n="edition.stores">Also available at:</p>
-          <ul class="stores__list"></ul>
-        </div>
+    <!-- ABOUT: nubes y pergamino, como el sitio v1 -->
+    <section id="author" class="about" aria-labelledby="author-title">
+      <div class="about__band">
+        <div class="wrap"><p class="about__label" data-i18n="author.kicker">About</p></div>
       </div>
-    </section>
-
-    <!-- AUTOR (zona clara, como la sección "About" del sitio anterior) -->
-    <section id="author" class="section section--paper" aria-labelledby="author-title">
-      <div class="wrap author">
-        <div class="author__text">
-          <p class="kicker" data-i18n="author.kicker">About</p>
-          <h2 id="author-title" class="section__title">Humberto Oyarzún Valdebenito</h2>
-          <p data-i18n="author.p1">A Chilean entrepreneur from Temuco. He met AI on a summer night in Coyhaique, on January 5, 2023, while studying Management Engineering at Universidad Autónoma de Chile, and he kept going.</p>
-          <p data-i18n="author.p2">Today he runs <strong>Araucan IA</strong>, which makes AI content for small businesses, and <strong>AI Otrebmuh</strong>, his creative AI channel. <em>Catch AI</em> is his first book.</p>
+      <div class="section section--parchment">
+        <div class="wrap author">
+          <div class="author__text">
+            <h2 id="author-title" class="section__title">Humberto Oyarzún Valdebenito</h2>
+            <p data-i18n="author.p1">A Chilean entrepreneur from Temuco. He met AI on a summer night in Coyhaique, on January 5, 2023, while studying Management Engineering at Universidad Autónoma de Chile, and he kept going.</p>
+            <p data-i18n="author.p2">Today he runs <strong>Araucan IA</strong>, which makes AI content for small businesses, and <strong>AI Otrebmuh</strong>, his creative AI channel. <em>Catch AI</em> is his first book.</p>
+          </div>
           <div class="author__links" data-profiles="professional"></div>
         </div>
-        <figure class="author__media">
-          <button class="lite-yt" type="button" data-yt="OFUI4e4OWHM" aria-label="Play the AI Otrebmuh short on YouTube" data-i18n-aria="author.play">
-            <span class="lite-yt__badge">AI Otrebmuh</span>
-            <svg class="lite-yt__icon" aria-hidden="true"><use href="assets/img/icons.svg#i-play"/></svg>
-          </button>
-          <figcaption data-i18n="author.video">A short from AI Otrebmuh. The video loads from YouTube when you press play.</figcaption>
-        </figure>
       </div>
     </section>
 
-    <!-- SERVICIOS -->
-    <section id="work" class="section section--paper section--paper-2" aria-labelledby="work-title">
+    <!-- SERVICIOS (en el sitio v1 estaban dentro de "About") -->
+    <section id="work" class="section section--parchment section--parchment-2" aria-labelledby="work-title">
       <div class="wrap">
         <div class="section__head">
           <p class="kicker" data-i18n="work.kicker">Work with me</p>
@@ -314,11 +367,49 @@
       </div>
     </section>
 
-    <!-- DONACIONES -->
-    <section id="support" class="section section--support" aria-labelledby="support-title">
+    <!-- CANALES: arena oscura y el short, como el sitio v1 -->
+    <section id="channels" class="section section--sand" aria-labelledby="channels-title">
+      <div class="wrap channels">
+        <figure class="channels__media">
+          <button class="lite-yt" type="button" data-yt="OFUI4e4OWHM" aria-label="Play the AI Otrebmuh short on YouTube" data-i18n-aria="author.play">
+            <span class="lite-yt__badge">AI Otrebmuh</span>
+            <svg class="lite-yt__icon" aria-hidden="true"><use href="assets/img/icons.svg#i-play"/></svg>
+          </button>
+          <figcaption data-i18n="author.video">A short from AI Otrebmuh. The video loads from YouTube when you press play.</figcaption>
+        </figure>
+        <div class="channels__text">
+          <h2 id="channels-title" class="channels__title" data-i18n="channels.title">Channels</h2>
+          <div class="channel-group">
+            <h3>AI Otrebmuh <span data-i18n="channels.creative">· creative</span></h3>
+            <ul class="profile-list" data-profiles="creative">
+              <li><a class="profile" href="https://www.youtube.com/@AIOtrebmuh" target="_blank" rel="noopener">YouTube @AIOtrebmuh</a></li>
+              <li><a class="profile" href="https://www.instagram.com/ai.otrebmuh/" target="_blank" rel="noopener">Instagram @ai.otrebmuh</a></li>
+              <li><a class="profile" href="https://www.tiktok.com/@ai.otrebmuh" target="_blank" rel="noopener">TikTok @ai.otrebmuh</a></li>
+            </ul>
+          </div>
+          <div class="channel-group">
+            <h3 data-i18n="channels.araucania">Araucan IA team</h3>
+            <ul class="profile-list" data-profiles="araucania">
+              <li><a class="profile" href="https://araucania.github.io/" target="_blank" rel="noopener">araucania.github.io</a></li>
+              <li><a class="profile" href="https://www.linkedin.com/company/araucan-ia/" target="_blank" rel="noopener">LinkedIn · Araucan IA</a></li>
+              <li><a class="profile" href="https://www.instagram.com/araucan.ia/" target="_blank" rel="noopener">Instagram @araucan.ia</a></li>
+              <li><a class="profile" href="https://www.tiktok.com/@araucan.ia" target="_blank" rel="noopener">TikTok @araucan.ia</a></li>
+            </ul>
+          </div>
+          <a class="all-links" href="links/">
+            <svg aria-hidden="true"><use href="assets/img/icons.svg#i-link"/></svg>
+            <span data-i18n="channels.all">All my links on one page</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- DONACIONES: ondas metálicas y corazón verde, como el sitio v1 -->
+    <section id="support" class="section section--metal" aria-labelledby="support-title">
       <div class="wrap">
-        <div class="section__head">
-          <p class="kicker kicker--green" data-i18n="support.kicker">Support this project 💚</p>
+        <div class="section__head section__head--center">
+          <img class="support__heart" src="assets/emoji/green-heart.webp" alt="" width="88" height="88" loading="lazy">
+          <p class="kicker kicker--green" data-i18n="support.kicker">Support this project</p>
           <h2 id="support-title" class="section__title" data-i18n="support.title">Keep the fire going</h2>
           <p class="section__lead" data-i18n="support.lead">Did you like the content? You can make a voluntary donation to support new publications like this one.</p>
         </div>
@@ -359,56 +450,18 @@
             <p class="give__warn" data-requires="support.worldAddress" hidden data-i18n="support.worldWarn">Send only on the World Chain network: tokens sent on another network can be lost.</p>
           </article>
         </div>
-        <p class="support__thanks" data-i18n="support.thanks">Thanks for helping share AI with more people ✨</p>
-      </div>
-    </section>
-
-    <!-- CANALES -->
-    <section id="channels" class="section section--deep" aria-labelledby="channels-title">
-      <div class="wrap">
-        <div class="section__head">
-          <p class="kicker" data-i18n="channels.kicker">Follow along</p>
-          <h2 id="channels-title" class="section__title" data-i18n="channels.title">Channels</h2>
-        </div>
-        <div class="channel-grid">
-          <div class="channel-group">
-            <h3>AI Otrebmuh <span data-i18n="channels.creative">· creative</span></h3>
-            <ul class="profile-list" data-profiles="creative">
-              <li><a class="profile" href="https://www.youtube.com/@AIOtrebmuh" target="_blank" rel="noopener">YouTube @AIOtrebmuh</a></li>
-              <li><a class="profile" href="https://www.instagram.com/ai.otrebmuh/" target="_blank" rel="noopener">Instagram @ai.otrebmuh</a></li>
-              <li><a class="profile" href="https://www.tiktok.com/@ai.otrebmuh" target="_blank" rel="noopener">TikTok @ai.otrebmuh</a></li>
-            </ul>
-          </div>
-          <div class="channel-group">
-            <h3 data-i18n="channels.professional">Professional</h3>
-            <ul class="profile-list" data-profiles="professional">
-              <li><a class="profile" href="https://www.linkedin.com/in/humberto-ov" target="_blank" rel="noopener">LinkedIn · Humberto Oyarzún</a></li>
-              <li><a class="profile" href="https://github.com/hoyarzun" target="_blank" rel="noopener">GitHub · hoyarzun</a></li>
-            </ul>
-          </div>
-          <div class="channel-group">
-            <h3 data-i18n="channels.araucania">Araucan IA team</h3>
-            <ul class="profile-list" data-profiles="araucania">
-              <li><a class="profile" href="https://araucania.github.io/" target="_blank" rel="noopener">araucania.github.io</a></li>
-              <li><a class="profile" href="https://www.linkedin.com/company/araucan-ia/" target="_blank" rel="noopener">LinkedIn · Araucan IA</a></li>
-              <li><a class="profile" href="https://www.instagram.com/araucan.ia/" target="_blank" rel="noopener">Instagram @araucan.ia</a></li>
-              <li><a class="profile" href="https://www.tiktok.com/@araucan.ia" target="_blank" rel="noopener">TikTok @araucan.ia</a></li>
-            </ul>
-          </div>
-        </div>
-        <a class="all-links" href="links/">
-          <svg aria-hidden="true"><use href="assets/img/icons.svg#i-link"/></svg>
-          <span data-i18n="channels.all">All my links on one page</span>
-        </a>
+        <p class="support__thanks"><span data-i18n="support.thanks">Thanks for helping share AI with more people</span> <img class="inline-emoji" src="assets/emoji/sparkles.webp" alt="" width="24" height="24" loading="lazy"></p>
       </div>
     </section>
   </main>
 
+  <!-- PIE: madera carbonizada, como el sitio v1 -->
   <footer class="site-footer">
     <div class="wrap">
-      <p class="site-footer__sign">✨ Humberto Oyarzún | Araucan IA | AI Otrebmuh | <span data-year>2026</span> ✨</p>
+      <p class="site-footer__sign"><img class="inline-emoji" src="assets/emoji/sparkles.webp" alt="" width="22" height="22" loading="lazy"> Humberto Oyarzún | Araucan IA | AI Otrebmuh | <span data-year>2026</span> <img class="inline-emoji" src="assets/emoji/sparkles.webp" alt="" width="22" height="22" loading="lazy"></p>
       <p class="site-footer__small"><span data-i18n="footer.rights">© 2025–2026 Humberto Oyarzún Valdebenito. Catch AI: Vision on AI. All rights reserved.</span></p>
       <p class="site-footer__small"><span data-i18n="footer.short">Short links:</span> <a href="amazon/">/amazon</a> · <a href="paperback/">/paperback</a> · <a href="links/">/links</a></p>
+      <p class="site-footer__small" data-i18n="footer.emoji">3D emoji: <a href="https://github.com/microsoft/fluentui-emoji">Microsoft Fluent Emoji</a> (MIT license).</p>
     </div>
   </footer>
 </body>

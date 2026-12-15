@@ -33,7 +33,20 @@
     "cta.paperback": "Tapa blanda",
     "hero.meta": "Segunda edición · 2026 · En Amazon · Libro en inglés",
     "hero.coverAlt": "Portada de Catch AI: Vision on AI, de Humberto Oyarzún Valdebenito",
-    "hero.more": "Qué trae el libro ↓",
+    "hero.more": "Descubre el libro ↓",
+    "cta.ebookAmazon": "eBook Kindle en Amazon",
+    "cta.paperbackAmazon": "Tapa blanda en Amazon",
+
+    "ebook.lead": "Explora una guía visionaria impulsada por inteligencia artificial. Conecta ideas, descubre herramientas y transforma tu forma de pensar.",
+    "ebook.note": "<strong>Segunda edición · 2026.</strong> Esta edición convierte las notas visuales de la primera en figuras y diagramas, y revisa el texto.",
+    "ebook.ebookLabel": "eBook Kindle",
+    "ebook.paperbackLabel": "Tapa blanda",
+    "ebook.paperbackMeta": "6 × 9 pulgadas · 192 páginas · ISBN 9798150495388",
+    "ebook.stores": "También disponible en:",
+
+    "chat.q": "Si pudieras estimar/exagerar una edad, ¿cuánto sería lo que una persona debe tener para saber más que tú en alguna temática o especialidad?",
+    "chat.typing": "La IA está escribiendo",
+    "chat.caption": "Una conversación con una IA, del primer sitio del libro.",
 
     "idea.kicker": "La idea del libro",
     "idea.title": "La IA es el fuego de esta generación",
@@ -82,17 +95,6 @@
     "inside.epilogue": "Epílogo",
     "inside.epilogueText": "Dos preguntas: ¿cómo cambió la IA tu forma de trabajar y de pensar? ¿Cómo equilibras la automatización con la creatividad humana?",
 
-    "edition.kicker": "Segunda edición · 2026",
-    "edition.title": "Elige tu formato",
-    "edition.lead": "Esta edición convierte las notas visuales de la primera en figuras y diagramas, y revisa el texto.",
-    "edition.ebook": "eBook Kindle",
-    "edition.ebookText": "Léelo en cualquier Kindle o en la app gratuita de Kindle.",
-    "edition.ebookCta": "Comprar el eBook en Amazon",
-    "edition.paperback": "Tapa blanda",
-    "edition.paperbackText": "Impreso bajo demanda: 6 × 9 pulgadas, 192 páginas.",
-    "edition.paperbackCta": "Comprar la tapa blanda en Amazon",
-    "edition.stores": "También disponible en:",
-
     "author.kicker": "Sobre el autor",
     "author.p1": "Emprendedor chileno de Temuco. Conoció la IA una noche de verano en Coyhaique, el 5 de enero de 2023, mientras estudiaba Ingeniería Comercial en la Universidad Autónoma de Chile, y no se detuvo.",
     "author.p2": "Hoy dirige <strong>Araucan IA</strong>, que crea contenido con IA para pymes, y <strong>AI Otrebmuh</strong>, su canal creativo de IA. <em>Catch AI</em> es su primer libro.",
@@ -118,7 +120,7 @@
     "work.call.booking": "Elegir un horario",
     "work.call.cta": "Agendar llamada",
 
-    "support.kicker": "Apoya este proyecto 💚",
+    "support.kicker": "Apoya este proyecto",
     "support.title": "Que el fuego siga encendido",
     "support.lead": "¿Te gustó el contenido? Puedes hacer una donación voluntaria para apoyar nuevas publicaciones como esta.",
     "support.paypal": "Paga con tu cuenta PayPal, por el monto que elijas.",
@@ -131,7 +133,7 @@
     "support.worldWarn": "Envía solo por la red World Chain: lo que se envía por otra red se puede perder.",
     "support.copy": "Copiar",
     "support.copied": "Copiado",
-    "support.thanks": "Gracias por ayudar a compartir la IA con más personas ✨",
+    "support.thanks": "Gracias por ayudar a compartir la IA con más personas",
 
     "channels.kicker": "Sígueme",
     "channels.title": "Canales",
@@ -142,6 +144,7 @@
 
     "footer.rights": "© 2025–2026 Humberto Oyarzún Valdebenito. Catch AI: Vision on AI. Todos los derechos reservados.",
     "footer.short": "Enlaces cortos:",
+    "footer.emoji": "Emojis 3D: <a href=\"https://github.com/microsoft/fluentui-emoji\">Microsoft Fluent Emoji</a> (licencia MIT).",
 
     /* /links */
     "links.bio": "Autor de <em>Catch AI: Vision on AI</em> · Araucan IA · AI Otrebmuh",

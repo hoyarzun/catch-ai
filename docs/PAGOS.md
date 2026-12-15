@@ -2,11 +2,11 @@
 
 Guía para conseguir el enlace de cada canal y ponerlo en el sitio. Todos van en [`assets/js/config.js`](../assets/js/config.js), dentro de `support`. Un canal vacío (`""`) no aparece en el sitio.
 
-## Estado al 10 de diciembre de 2026
+## Estado al 15 de diciembre de 2026
 
 | Canal | Estado | Valor en `config.js` |
 | --- | --- | --- |
-| PayPal | ✅ Activo y verificado | `support.paypal` = `https://www.paypal.com/paypalme/HUMBERTO0864` |
+| PayPal | ✅ Activo; verificado con el conector de PayPal el 15-dic-2026 | `support.paypal` = `https://www.paypal.com/paypalme/HUMBERTO0864` |
 | Wise | ⏳ Falta tu Wisetag | `support.wise` = `""` |
 | Worldcoin (WLD) | ⏳ Falta tu usuario o dirección de World App | `support.worldUsername` = `""`, `support.worldAddress` = `""` |
 
@@ -15,6 +15,13 @@ Guía para conseguir el enlace de cada canal y ponerlo en el sitio. Todos van en
 - El enlace del sitio anterior, `paypal.me/HUMBERTO0864`, abre el perfil **Humberto Oyarzun Valdebenito (@HUMBERTO0864)**, con el botón **Enviar** activo (revisado el 10-dic-2026). El sitio nuevo usa ese mismo enlace.
 - Las donaciones llegan aunque no entres a la cuenta, pero para retirarlas al banco tienes que recuperar el acceso a PayPal (el mensaje de verificación no te estaba llegando).
 - Si algún día cambias tu enlace de PayPal.Me, reemplázalo en `support.paypal`.
+
+### Verificación con el conector de PayPal (15-dic-2026)
+
+- El conector de PayPal responde y está conectado a tu cuenta personal: es la que tiene los enlaces de pago de GGGFit (coaching mensual, USD 180) y Avava Mask, ambos activos.
+- No hay transacciones en los últimos 31 días (16-nov al 15-dic-2026), así que todavía no hay donaciones que revisar.
+- No hay un enlace de pago para donaciones: el sitio usa PayPal.Me, que sigue activo con el perfil «Humberto Oyarzun Valdebenito (@HUMBERTO0864)».
+- Opción para más adelante: un enlace de pago de PayPal como el de GGGFit muestra «pagar con tarjeta», así que permitiría apoyar sin cuenta PayPal. Esos enlaces llevan montos fijos (por ejemplo, USD 3, 5 y 10 como opciones). Si lo creas, ponlo en `support.paypal`.
 
 ## Wise (Wisetag)
 

@@ -7,7 +7,7 @@
 **Sitio del libro de Humberto Oyarzún Valdebenito, y embudo hacia sus servicios, canales y formas de apoyo.**
 
 [![Sitio en línea](https://img.shields.io/badge/sitio-hoyarzun.github.io%2Fcatch--ai-4325c1?style=flat-square)](https://hoyarzun.github.io/catch-ai/)
-[![Versión](https://img.shields.io/badge/versión-1.0.0-b757d5?style=flat-square)](CHANGELOG.md)
+[![Versión](https://img.shields.io/badge/versión-1.1.0-b757d5?style=flat-square)](CHANGELOG.md)
 
 </div>
 
@@ -23,6 +23,8 @@
 - [Cambiar un enlace (Amazon, pagos, redes)](#cambiar-un-enlace-amazon-pagos-redes)
 - [Qué tiene el sitio](#qué-tiene-el-sitio)
 - [Contenido verificado con el libro](#contenido-verificado-con-el-libro)
+- [Aspecto visual del sitio v1](#aspecto-visual-del-sitio-v1)
+- [Emojis y licencias](#emojis-y-licencias)
 - [Estructura del repositorio](#estructura-del-repositorio)
 - [Trabajar en el sitio](#trabajar-en-el-sitio)
 - [Identidad visual](#identidad-visual)
@@ -64,17 +66,19 @@ Cómo conseguir cada enlace de pago, paso a paso: [docs/PAGOS.md](docs/PAGOS.md)
 
 ## Qué tiene el sitio
 
-Una página principal y una página de enlaces, en inglés y español (botón **ES / EN**).
+Una página principal y una página de enlaces, en inglés y español (botón **ES / EN**). La página principal sigue el orden del Google Site v1:
 
-- **Portada:** el libro con su portada real, el gancho de la contraportada (*This isn't just search. This thinks with me.*) y botones al eBook y a la tapa blanda.
-- **La idea del libro:** la nota que abre el libro (original en español; traducida en la versión en inglés) y para quién es.
-- **Cuatro entradas a la IA:** los puntos principales del Google Site anterior (*Entry level AI*, *AI for Small Business Owners*, *Digital Intelligence*, *More AI*), reescritos según lo que el libro realmente cubre, con sus capítulos.
+- **Portada:** cielo estrellado, la portada real con destellos ✨, el gancho de la contraportada (*This isn't just search. This thinks with me.*) y botones al eBook y a la tapa blanda.
+- **Nube de palabras:** palabras de «atrapar» y del libro (*catch, detect, find, discover…*), en una pantalla de tableta.
+- **Ebook:** la tarjeta del sitio v1 («Explora una guía visionaria…»), ahora con la portada real, la 2ª edición, ASIN, ISBN y botones de compra, sobre montañas con niebla. La lista `stores` suma otras tiendas cuando existan.
+- **La idea del libro:** la conversación con la IA del sitio v1 (*aimademedoit*) y la nota que abre el libro, sobre una pizarra verde.
+- **Cuatro entradas a la IA:** los puntos principales del sitio v1 (*Entry level AI*, *AI for small business owners*, *Digital intelligence*, *More AI*), reescritos según lo que el libro cubre: dos sobre un cielo con cumbres nevadas y dos sobre una red neuronal.
 - **Dentro del libro:** los tres actos y los doce capítulos de la 2ª edición, con introducción y epílogo.
-- **Formatos:** eBook Kindle (ASIN) y tapa blanda (ISBN, 6 × 9 in, 192 páginas). La lista `stores` suma otras tiendas cuando existan.
-- **Sobre el autor**, con el short de AI Otrebmuh que estaba en el sitio anterior (se carga desde YouTube solo al presionar reproducir).
+- **About:** encabezado con nubes y pergamino, como el sitio v1, con el autor y sus perfiles profesionales.
 - **Trabajemos juntos:** Coaching de IA (USD 45, por WhatsApp), Araucan IA y AI Otrebmuh, más el llamado «¿Te interesa? Agenda una llamada».
-- **Apoya este proyecto 💚:** PayPal, Wise y Worldcoin (WLD). Cada opción aparece cuando su enlace está en `config.js`.
-- **Canales:** AI Otrebmuh (creativo), perfil profesional y equipo Araucan IA.
+- **Canales:** el short de AI Otrebmuh y las redes de AI Otrebmuh y de Araucan IA, sobre arena oscura (el video se carga desde YouTube solo al presionar reproducir).
+- **Apoya este proyecto:** corazón verde, PayPal, Wise y Worldcoin (WLD) sobre ondas metálicas. Cada opción aparece cuando su enlace está en `config.js`.
+- **Pie de página:** la firma del sitio v1 sobre madera carbonizada.
 - **Técnica:** HTML, CSS y JavaScript sin dependencias ni paso de compilación; tipografía alojada en el sitio; sin cookies ni rastreo; datos para buscadores (Open Graph y datos estructurados del libro); diseño adaptable a celulares y accesible con teclado.
 
 ## Contenido verificado con el libro
@@ -87,6 +91,34 @@ Los textos se revisaron contra la 2ª edición (PDF interior de 192 páginas, co
 - Cambios respecto del sitio anterior: el libro no menciona RAG ni n8n, así que «Digital Intelligence» ahora describe lo que sí trae (stack personal, *Context River*, agentes livianos, Make o Zapier y *vibe coding*). La frase «AI for Small Business Owners: Simple, Profitable Systems» no es un título del libro; el punto se mantiene con los casos de pymes y las automatizaciones simples de los capítulos 4, 5, 8 y 12.
 - Universidad: «Universidad Autónoma de Chile», como en la 2ª edición.
 - Se corrigieron los enlaces de prueba del sitio anterior (WhatsApp de ejemplo y Calendly de ejemplo).
+
+## Aspecto visual del sitio v1
+
+La versión 1.1 retoma las imágenes y fondos del Google Site «bookcai». Las fotos y fondos de Google Sites no se copiaron, porque no está claro si se pueden usar fuera de Google Sites; se rehicieron como arte original del sitio:
+
+| En el sitio v1 | En este sitio | Archivo |
+| --- | --- | --- |
+| Fondo de estrellas brillantes | Cielo estrellado animado | CSS (`.stars`) |
+| Foto de tableta con nube de palabras y ✨ | Nube de palabras en una tableta, con ✨ | HTML y CSS (`.cloud-band`) |
+| Montañas azules con niebla | Cordillera con niebla | `assets/img/mountains-mist.svg` |
+| Tarjeta «Ebook» turquesa | La misma tarjeta, con la portada real | CSS (`.ebook`) |
+| Capturas de *aimademedoit* sobre pizarra verde | La conversación rehecha en HTML | `assets/img/tex-chalkboard.webp` |
+| Cielo con montañas nevadas | Cielo con cumbres nevadas | `assets/img/mountains-sky.svg` |
+| Red neuronal turquesa y violeta | Red de nodos y líneas | `assets/img/network.svg` |
+| Nubes grises de «About» | Nubes grises | `assets/img/clouds.svg` |
+| Pergamino | Pergamino | `assets/img/tex-parchment.webp` |
+| Arena oscura de «Channels» | Arena oscura | `assets/img/tex-sand.webp` |
+| Ondas metálicas de las donaciones | Ondas metálicas | `assets/img/metal-waves.svg` |
+| Madera carbonizada del pie | Madera carbonizada | `assets/img/tex-charred.webp` |
+
+## Emojis y licencias
+
+Los emojis del sitio v1 se ven con el diseño de Apple, que no tiene una licencia pública para usarse en un sitio comercial. Este sitio usa el diseño **Microsoft 3D Fluent**, que Emojipedia muestra entre sus diseños y que Microsoft publica con licencia **MIT**: se puede usar con fines personales y comerciales, siempre que se mantenga el aviso de la licencia.
+
+- Archivos: `assets/emoji/*.webp` (192 × 192), convertidos desde el repositorio oficial [microsoft/fluentui-emoji](https://github.com/microsoft/fluentui-emoji).
+- Licencia: [assets/emoji/LICENSE-fluentui-emoji.txt](assets/emoji/LICENSE-fluentui-emoji.txt). El pie de página menciona el origen.
+- Emojis usados: ✨ destellos, 📓 cuaderno, 🔥 fuego, 📚 libros, 💯 cien puntos, 🤖 robot, ✅ marca de verificación y 💚 corazón verde.
+- Para sumar otro emoji: descarga su versión *3D* desde ese repositorio, conviértela a WebP de 192 × 192 y guárdala en `assets/emoji/`.
 
 ## Estructura del repositorio
 
@@ -106,7 +138,8 @@ Los textos se revisaron contra la 2ª edición (PDF interior de 192 páginas, co
 │   ├── css/styles.css         Estilos (colores y tipografía en :root)
 │   ├── fonts/                 Inter (licencia SIL OFL 1.1)
 │   ├── icons/                 Favicon e íconos de la app
-│   └── img/                   Portada, emblema, íconos y imagen para redes
+│   ├── emoji/                 Emojis 3D (Microsoft Fluent, licencia MIT)
+│   └── img/                   Portada, emblema, íconos, fondos, texturas e imagen para redes
 ├── docs/
 │   ├── PAGOS.md               Cómo conseguir cada enlace de pago
 │   └── capturas/              Imágenes de este README
@@ -136,13 +169,13 @@ Los textos se revisaron contra la 2ª edición (PDF interior de 192 páginas, co
 ### Con una nueva edición del libro
 
 1. Cambia `amazon.ebook` y `amazon.paperback` en `config.js` (los enlaces cortos se actualizan solos).
-2. Actualiza el ASIN, el ISBN y las páginas en la sección de formatos de `index.html` y en `assets/js/main.js` (datos estructurados).
+2. Actualiza el ASIN, el ISBN y las páginas en la tarjeta «Ebook» de `index.html`, en las claves `ebook.*` de `assets/js/main.js` y en sus datos estructurados.
 3. Reemplaza las imágenes de portada y la imagen para redes.
 4. Anota la versión en `CHANGELOG.md`.
 
 ## Identidad visual
 
-El diseño toma la portada de la 2ª edición y el estilo del Google Site anterior: cielo estrellado, tarjetas redondeadas, emojis en los puntos principales, una sección clara para «About» y verde en las donaciones.
+El diseño toma la portada de la 2ª edición y el estilo del Google Site anterior: cada sección tiene el fondo de su par en el sitio v1 (ver [Aspecto visual del sitio v1](#aspecto-visual-del-sitio-v1)), con emojis 3D en los puntos principales.
 
 | Color | Hex | Uso |
 | --- | --- | --- |
@@ -154,7 +187,9 @@ El diseño toma la portada de la 2ª edición y el estilo del Google Site anteri
 | Azul | `#4d79fc` | Brillos y acentos |
 | Rosado | `#ff3d81` | Detalle del emblema |
 | Cielo | `#b9ceff` | Etiquetas |
-| Papel | `#f6f2ff` | Secciones claras |
+| Turquesa | `#0f2027` → `#2c5364` | Tarjeta «Ebook» del sitio v1 |
+| Pizarra | `#173f39` | La idea del libro |
+| Pergamino | `#ead3a0` | About y servicios |
 
 Tipografía: **Inter** (400 y 600) para textos e **Inter Display** (800) para títulos, como la portada.
 
@@ -164,4 +199,4 @@ GitHub Pages publica la rama `main` (carpeta raíz) en <https://hoyarzun.github.
 
 ## Derechos y licencias
 
-© 2025–2026 Humberto Oyarzún Valdebenito. El libro *Catch AI: Vision on AI*, su portada, los textos y las imágenes son del autor; todos los derechos reservados. Amazon y Kindle son marcas de Amazon.com, Inc. La tipografía Inter se distribuye bajo la licencia SIL Open Font License 1.1 (ver [assets/fonts/LICENSE-Inter.txt](assets/fonts/LICENSE-Inter.txt)).
+© 2025–2026 Humberto Oyarzún Valdebenito. El libro *Catch AI: Vision on AI*, su portada, los textos y las imágenes son del autor; todos los derechos reservados. Amazon y Kindle son marcas de Amazon.com, Inc. La tipografía Inter se distribuye bajo la licencia SIL Open Font License 1.1 (ver [assets/fonts/LICENSE-Inter.txt](assets/fonts/LICENSE-Inter.txt)). Los emojis 3D son de Microsoft Fluent Emoji, con licencia MIT (ver [assets/emoji/LICENSE-fluentui-emoji.txt](assets/emoji/LICENSE-fluentui-emoji.txt)). Las texturas y fondos de `assets/img` son originales de este sitio.
